@@ -1,5 +1,10 @@
 # Changelog
 
+
+## 10. november 2026
+
+Rettet fejl i ecosystem.config.js path til applikationen blev ikke ændret da mappen backend blev fjernet 21. september 2026
+
 ## 6. november 2026
 
 - Npm Update
