@@ -4,7 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="417540af-cddb-4a74-b6a3-bfe9aceacff6" name="Changes" comment="- Npm Update&#10;- gitignore opdteret så dist fjernes fra repo" />
+    <list default="true" id="417540af-cddb-4a74-b6a3-bfe9aceacff6" name="Changes" comment="Korrektur stylesheets">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/static/stylesheets/layout.css" beforeDir="false" afterPath="$PROJECT_DIR$/static/stylesheets/layout.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/views/bookstore/authors/sample.hbs" beforeDir="false" afterPath="$PROJECT_DIR$/views/bookstore/authors/sample.hbs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/views/bookstore/books/sample.hbs" beforeDir="false" afterPath="$PROJECT_DIR$/views/bookstore/books/sample.hbs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/views/bookstore/users/sample.hbs" beforeDir="false" afterPath="$PROJECT_DIR$/views/bookstore/users/sample.hbs" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -23,61 +29,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0020506697293257" />
-      <entry key="MS500" value="1.3450803551432764" />
-      <entry key="S2" value="2.5370247419413183" />
-      <entry key="S5" value="4.163092950470536" />
-      <entry key="S10" value="6.022679259829336" />
-      <entry key="S30" value="9.013152935350064" />
-      <entry key="S60" value="11.401053073126011" />
-      <entry key="M2" value="16.792195016995784" />
-      <entry key="M5" value="39.505198683690345" />
-      <entry key="M10" value="66.17167969388963" />
-      <entry key="M15" value="80.78342107093205" />
-      <entry key="M30" value="99.89720622631275" />
-      <entry key="H1" value="112.72478518774358" />
-      <entry key="H2" value="133.4123255219575" />
-      <entry key="H4" value="178.02039831916153" />
-      <entry key="D1" value="292.44790303321776" />
-      <entry key="W1" value="327.50178214384954" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000141197969669" />
+      <entry key="S2" value="1.1176448837598294" />
+      <entry key="S5" value="1.68618541702693" />
+      <entry key="S10" value="2.539465009243324" />
+      <entry key="S30" value="3.8643179098165072" />
+      <entry key="S60" value="4.384445503354732" />
+      <entry key="M2" value="4.762231684089115" />
+      <entry key="M5" value="6.771558043406662" />
+      <entry key="M10" value="19.419630541972023" />
+      <entry key="M15" value="36.36263806057691" />
+      <entry key="M30" value="75.7580787915519" />
+      <entry key="H1" value="113.42816859108068" />
+      <entry key="H2" value="150.9884548390375" />
+      <entry key="H4" value="204.92232825605694" />
+      <entry key="D1" value="332.6390911659811" />
+      <entry key="W1" value="371.73642346324897" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="8.730963351196865E-304" />
-      <entry key="S2" value="1.71895909158196E-76" />
-      <entry key="S5" value="4.94431596614639E-31" />
-      <entry key="S10" value="7.031583012484734E-16" />
-      <entry key="S30" value="8.892373642994385E-6" />
-      <entry key="S60" value="0.0029820083237634292" />
-      <entry key="M2" value="0.0546077679800542" />
-      <entry key="M5" value="0.3125372383260791" />
-      <entry key="M10" value="0.5590503003541621" />
-      <entry key="M15" value="0.6786313578430155" />
-      <entry key="M30" value="0.8237908459330053" />
-      <entry key="H1" value="0.907629244754159" />
-      <entry key="H2" value="0.9526957776510607" />
-      <entry key="H4" value="0.9760613595727781" />
-      <entry key="D1" value="0.9959698386309841" />
-      <entry key="W1" value="0.9994232657530157" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="3.721771476432265E-142" />
+      <entry key="S10" value="1.929189331411582E-71" />
+      <entry key="S30" value="2.6819969760956125E-24" />
+      <entry key="S60" value="1.6376803644471066E-12" />
+      <entry key="M2" value="1.2797188614875957E-6" />
+      <entry key="M5" value="0.00439385608818715" />
+      <entry key="M10" value="0.06628616815133566" />
+      <entry key="M15" value="0.16378794832556545" />
+      <entry key="M30" value="0.4047072377973559" />
+      <entry key="H1" value="0.63616604577528" />
+      <entry key="H2" value="0.7976001791469713" />
+      <entry key="H4" value="0.8930846427673973" />
+      <entry key="D1" value="0.9813308160440731" />
+      <entry key="W1" value="0.9973113846780158" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9157183725765633" />
-      <entry key="MS500" value="1.3193119001977445" />
-      <entry key="S2" value="2.5210542881713947" />
-      <entry key="S5" value="4.152570212718739" />
-      <entry key="S10" value="6.015278494546882" />
-      <entry key="S30" value="9.00800467726846" />
-      <entry key="S60" value="11.398164161461539" />
-      <entry key="M2" value="16.838998255858247" />
-      <entry key="M5" value="39.805565874571535" />
-      <entry key="M10" value="66.7191037966991" />
-      <entry key="M15" value="81.45223548279507" />
-      <entry key="M30" value="100.71471994967904" />
-      <entry key="H1" value="113.62881511698532" />
-      <entry key="H2" value="134.36287411240022" />
-      <entry key="H4" value="178.9950292244997" />
-      <entry key="D1" value="293.4434856442833" />
-      <entry key="W1" value="328.50114364678404" />
+      <entry key="MS100" value="0.009099481144284811" />
+      <entry key="MS500" value="0.39072208466500835" />
+      <entry key="S2" value="0.8845240867279409" />
+      <entry key="S5" value="1.5346576541203387" />
+      <entry key="S10" value="2.420720136749428" />
+      <entry key="S30" value="3.802016732588638" />
+      <entry key="S60" value="4.348816162068261" />
+      <entry key="M2" value="4.743067114653935" />
+      <entry key="M5" value="6.767536474275431" />
+      <entry key="M10" value="19.479941785366936" />
+      <entry key="M15" value="36.52071905353213" />
+      <entry key="M30" value="76.15779260997265" />
+      <entry key="H1" value="114.06076495566192" />
+      <entry key="H2" value="151.78370532792198" />
+      <entry key="H4" value="205.813820035349" />
+      <entry key="D1" value="333.6199919233343" />
+      <entry key="W1" value="372.7336662536726" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -85,51 +91,56 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3JdusujigiMC22UWtfhBQT7Ic9D" />
+  <component name="ProjectViewFrontendState">
+    <option name="autoscrollToSource" value="true" />
+  </component>
   <component name="ProjectViewState">
     <option name="autoscrollToSource" value="true" />
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Docker.Docker Run Prod.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.Docker run.executor&quot;: &quot;Run&quot;,
-    &quot;Jest.Jest All Tests.executor&quot;: &quot;Run&quot;,
-    &quot;KEY_CHAT_IN_TOOLWINDOW&quot;: &quot;false&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Shell Script.Docker build image.executor&quot;: &quot;Run&quot;,
-    &quot;Shell Script.Fjern Containere.executor&quot;: &quot;Run&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/projects/sourcecode/javascript/ts-webpackdemo&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs.jest.jest_package&quot;: &quot;/home/projects/sourcecode/javascript/ts-training/node_modules/jest&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;npm.Build Prod and run.executor&quot;: &quot;Run&quot;,
-    &quot;npm.Build.executor&quot;: &quot;Run&quot;,
-    &quot;npm.Run Dev.executor&quot;: &quot;Run&quot;,
-    &quot;npm.Run Prod.executor&quot;: &quot;Run&quot;,
-    &quot;npm.Victoria test.executor&quot;: &quot;Run&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;/home/projects/sourcecode/javascript/ts-training/node_modules/typescript/lib&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Docker.Docker Run Prod.executor": "Run",
+    "Docker.Docker run.executor": "Run",
+    "Jest.Jest All Tests.executor": "Run",
+    "KEY_CHAT_IN_TOOLWINDOW": "false",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Shell Script.Docker build image.executor": "Run",
+    "Shell Script.Fjern Containere.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/home/projects/sourcecode/javascript/vitedemo/web/css/layout.css",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs.jest.jest_package": "/home/projects/sourcecode/javascript/ts-training/node_modules/jest",
+    "nodejs_package_manager_path": "npm",
+    "npm.Build Prod and run.executor": "Run",
+    "npm.Build.executor": "Run",
+    "npm.Run Dev.executor": "Run",
+    "npm.Run Prod.executor": "Run",
+    "npm.Victoria test.executor": "Run",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "/home/projects/sourcecode/javascript/ts-training/node_modules/typescript/lib",
+    "two.files.diff.last.used.file": "/home/projects/sourcecode/javascript/vitedemo/web/css/layout.css"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/static/stylesheets" />
       <recent name="$PROJECT_DIR$/static" />
     </key>
   </component>
-  <component name="RunManager" selected="Shell Script.Fjern Containere">
+  <component name="RunManager" selected="npm.Run Dev">
     <configuration name="Jest All Tests" type="JavaScriptTestRunnerJest">
       <node-interpreter value="project" />
       <node-options value="--experimental-vm-modules --localstorage-file=./jest-storage" />
@@ -231,7 +242,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.10968.77" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-WS-263.9005.87" />
       </set>
     </attachedChunks>
   </component>
@@ -252,6 +263,15 @@
       <workItem from="1791905898632" duration="3000" />
       <workItem from="1793981545302" duration="128000" />
       <workItem from="1793981688405" duration="798000" />
+      <workItem from="1794315562315" duration="262000" />
+      <workItem from="1794557430375" duration="14000" />
+      <workItem from="1795600503382" duration="22000" />
+      <workItem from="1798721544795" duration="304000" />
+      <workItem from="1798726487139" duration="1385000" />
+      <workItem from="1798727885458" duration="544000" />
+      <workItem from="1798728595637" duration="36000" />
+      <workItem from="1798729764417" duration="511000" />
+      <workItem from="1798819540956" duration="1700000" />
     </task>
     <task id="LOCAL-00001" summary="Applikationen er flyttet fra mappen backend til ts-training.">
       <option name="closed" value="true" />
@@ -285,7 +305,31 @@
       <option name="project" value="LOCAL" />
       <updated>1793982462607</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Rettet fejl i ecosystem.config.js path til applikationen blev ikke ændret da mappen backend blev fjernet 21. september 2026">
+      <option name="closed" value="true" />
+      <created>1794315815561</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1794315815562</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Korrektur stylesheets">
+      <option name="closed" value="true" />
+      <created>1798726683414</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1798726683414</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Korrektur stylesheets">
+      <option name="closed" value="true" />
+      <created>1798727723579</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1798727723579</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -307,6 +351,8 @@
     <MESSAGE value="justering packags.json script test" />
     <MESSAGE value="Fjernet ikke anvendte packages dotenv og morgan" />
     <MESSAGE value="- Npm Update&#10;- gitignore opdteret så dist fjernes fra repo" />
-    <option name="LAST_COMMIT_MESSAGE" value="- Npm Update&#10;- gitignore opdteret så dist fjernes fra repo" />
+    <MESSAGE value="Rettet fejl i ecosystem.config.js path til applikationen blev ikke ændret da mappen backend blev fjernet 21. september 2026" />
+    <MESSAGE value="Korrektur stylesheets" />
+    <option name="LAST_COMMIT_MESSAGE" value="Korrektur stylesheets" />
   </component>
 </project>
